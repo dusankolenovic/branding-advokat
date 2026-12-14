@@ -17,8 +17,10 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);font-optical-sizing:auto;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.band{padding-block:clamp(40px,5vw,88px);padding-inline:max(3vw,18px)}
-.in{max-width:1480px;margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,18px)}
+.in{max-width:1180px;margin-inline:auto}
+/* wide screens: scale the whole page so it keeps the proportions it has at about 1250px */
+@media(min-width:1440px){html{zoom:1.15}}@media(min-width:1680px){html{zoom:1.32}}@media(min-width:1920px){html{zoom:1.5}}@media(min-width:2300px){html{zoom:1.75}}
 h1,h2,h3{font-weight:400;font-variation-settings:"opsz" 72;letter-spacing:-.015em;line-height:1.05;margin:0}
 h2{font-size:clamp(38px,5vw,58px);margin-bottom:28px}
 h3{font-size:24px;margin-bottom:8px}
@@ -32,16 +34,17 @@ a{color:inherit}
 </style>
 </head>
 <body>
+<script>{const r=document.documentElement,f=()=>r.style.setProperty("--vh",innerHeight/(parseFloat(getComputedStyle(r).zoom)||1)+"px");f();addEventListener("resize",f)}</script>
 
 <style>
-.hero{min-height:min(80vh,780px);display:flex;flex-direction:column;justify-content:center;padding-top:clamp(56px,8vw,96px)}
+.hero{min-height:calc(var(--vh,100svh) - clamp(96px,14vw,224px));display:flex;flex-direction:column;justify-content:center}
 .wd{white-space:nowrap}
 .word{font-size:clamp(64px,13.5vw,188px);letter-spacing:-.03em;line-height:.92}
 .role{font:italic 400 clamp(20px,2.4vw,30px)/1.2 var(--serif);color:var(--mut);margin:clamp(14px,2vw,24px) 0 0 .06em}
 .lead{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-top:clamp(56px,9vw,120px);padding-top:20px;border-top:1px solid var(--hair)}
 .lead p{font-size:clamp(18px,1.6vw,21px);margin:0}
 </style>
-<header class="band" id="top" style="padding-bottom:0">
+<header class="band" id="top">
   <div class="in hero">
     <div id="word" class="mast"><h1 class="word">Sanja Brkić<span class="dot">.</span></h1>
     <div class="role">Advokat</div></div>
