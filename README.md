@@ -2,7 +2,7 @@
 
 Ime, jedna bordo tačka, crno mastilo na belom papiru.
 
-Brand book: https://claude.ai/artifact/Thy9o7Pbr2Dk4CYRtQVF92
+Brand book: https://dusankolenovic.github.io/branding-advokat/
 
 | Folder | Sadržaj |
 |---|---|
@@ -11,7 +11,8 @@ Brand book: https://claude.ai/artifact/Thy9o7Pbr2Dk4CYRtQVF92
 | `vizitka/` | PDF za štampu, 85 × 55 mm sa 3 mm za sečenje, i pregled. |
 | `mejl-potpis/` | Potpis i uputstvo za Gmail i Outlook. |
 | `fontovi/` | Newsreader i Geist, sa licencama (SIL Open Font License). |
-| `brand-book/` | Kod stranice brand booka. Preuzimanje fajlova sa stranice radi samo na claude.ai. |
+| `index.html`, `assets/`, `files/` | Javna stranica brand booka, sa preuzimanjem materijala. |
+| `brand-book/` | Ista stranica u verziji za claude.ai. |
 | `izvor/` | Skripte kojima su napravljeni template-ovi, logo i vizitka. |
 
 ## Boje
