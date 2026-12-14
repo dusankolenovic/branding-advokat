@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brend Sanja Brkić</title>
+<title>Branding advokat</title>
 <meta name="claude:search" content="Vodič kroz brend advokata: priča o imenu i tački, logo, boje, fontovi i materijali za preuzimanje (dopis, podnesak, opšti dokument, vizitka, mejl potpis, logo, fontovi). Bela strana, crna slova, jedna bordo tačka, mirne animacije pri skrolovanju. Brand book, brand guidelines.">
 <style>
 @font-face{font-family:'Newsreader';font-style:normal;font-display:swap;font-weight:200 800;src:url(assets/newsreader-latin-ext-opsz-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -17,7 +17,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);font-optical-sizing:auto;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(80px,11vw,176px);padding-inline:max(5vw,18px)}
 .in{max-width:1180px;margin-inline:auto}
 /* wide screens: scale the whole page so it keeps the proportions it has at about 1250px */
 @media(min-width:1440px){html{zoom:1.15}}@media(min-width:1680px){html{zoom:1.32}}@media(min-width:1920px){html{zoom:1.5}}@media(min-width:2300px){html{zoom:1.75}}
@@ -37,14 +37,14 @@ a{color:inherit}
 <script>{const r=document.documentElement,f=()=>r.style.setProperty("--vh",innerHeight/(parseFloat(getComputedStyle(r).zoom)||1)+"px");f();addEventListener("resize",f)}</script>
 
 <style>
-.hero{min-height:calc(var(--vh,100svh) - clamp(96px,14vw,224px));display:flex;flex-direction:column;justify-content:center}
+.hero{min-height:var(--vh,100svh);display:flex;flex-direction:column;justify-content:center;padding-block:32px}
 .wd{white-space:nowrap}
 .word{font-size:clamp(64px,13.5vw,188px);letter-spacing:-.03em;line-height:.92}
 .role{font:italic 400 clamp(20px,2.4vw,30px)/1.2 var(--serif);color:var(--mut);margin:clamp(14px,2vw,24px) 0 0 .06em}
-.lead{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-top:clamp(56px,9vw,120px);padding-top:20px;border-top:1px solid var(--hair)}
+.lead{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-top:clamp(40px,6vw,88px);padding-top:20px;border-top:1px solid var(--hair)}
 .lead p{font-size:clamp(18px,1.6vw,21px);margin:0}
 </style>
-<header class="band" id="top">
+<header class="band" id="top" style="padding-block:0">
   <div class="in hero">
     <div id="word" class="mast"><h1 class="word">Sanja Brkić<span class="dot">.</span></h1>
     <div class="role">Advokat</div></div>
@@ -63,7 +63,8 @@ a{color:inherit}
 .js .quote .end.in{color:var(--wine)}
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,6vw,96px)}
 .story h2{position:sticky;top:96px;align-self:start}
-.promise{font:400 clamp(28px,3.6vw,46px)/1.15 var(--serif);font-variation-settings:"opsz" 72;letter-spacing:-.015em;margin:clamp(64px,9vw,120px) 0 0;max-width:22ch}
+.pp{min-height:var(--vh,100svh);display:flex;align-items:center;margin-top:clamp(48px,8vw,120px)}
+.promise{font:400 clamp(28px,3.6vw,46px)/1.15 var(--serif);font-variation-settings:"opsz" 72;letter-spacing:-.015em;margin:0;max-width:22ch}
 .promise .w{transition:color .45s var(--ease)}
 .js .promise .w{color:var(--faint)}
 .js .promise .w.in{color:var(--ink)}
@@ -83,7 +84,7 @@ a{color:inherit}
       <p><strong style="font-weight:500">Zašto bordo.</strong> Bordo je topao, a ozbiljan. Nosi prijatnost, profesionalnost i sofisticiranost, bez buke. To je boja kožnih korica pravnih knjiga, prenesena na jednu tačku.</p>
     </div>
   </div>
-  <p class="promise" id="promise">Tačka je obećanje Sanjinim klijentima: kad ona završi, nema otvorenih pitanja.</p>
+  <div class="pp"><p class="promise" id="promise">Tačka je obećanje Sanjinim klijentima: kad ona završi, nema otvorenih pitanja.</p></div>
   <div class="three">
     <div><h3>Poverenje</h3><p class="sm">Brend ne obećava ništa što Sanjina praksa nije dokazala.</p></div>
     <div><h3>Jasnoća</h3><p class="sm">Jedna misao, jedna rečenica. Svaki dokument se čita lako, od naslova do potpisa.</p></div>
@@ -300,7 +301,7 @@ if (!reduce) {
   const frame = () => {
     ticking = false;
     inkRun(q, qw, 0.86, 0.62, qend);
-    inkRun(pr, pw, 0.9, 0.5);
+    inkRun(pr, pw, 0.72, 0.36);
     three.style.setProperty('--k', ease(prog(three, 0.95, 0.4)).toFixed(4));
     setRatio(ease(prog(rb, 0.95, 0.5)));
     mats.forEach(m => { const k = ease(prog(m, 1.02, 0.34)); m.style.opacity = (0.35 + 0.65 * k).toFixed(3); m.style.transform = `translate3d(0,${(28 * (1 - k)).toFixed(1)}px,0)`; });
